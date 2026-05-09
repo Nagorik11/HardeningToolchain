@@ -1,0 +1,15 @@
+# Logs and reports
+*.log
+*-AI-ready.json
+*-context-AI.json
+
+# Temporary files
+/tmp/nmap.xml
+/tmp/lynis-report.dat
+
+# Distribution folder
+security-toolkit-dist/
+
+# OS files
+.DS_Store
+Thumbs.db
